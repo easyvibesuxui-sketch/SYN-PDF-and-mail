@@ -585,4 +585,19 @@ export const variants = {
       tabs: showcase(x),
     };
   },
+
+  // Same as field-types, but the image field holds several photos (multi-select upload):
+  // 4 photos now, 3 in its Last Answer
+  'field-types-multi-image': (lang) => {
+    const report = variants['field-types'](lang);
+    const multi = (f) =>
+      f.type === 'image'
+        ? {
+            ...f,
+            photos: ['other', 'front-view', 'left-45', 'bucket'].map((n) => ph(n)),
+            lastAnswer: { photos: ['back-view', 'right-45', 'cabin'].map((n) => ph(n)) },
+          }
+        : f;
+    return { ...report, tabs: report.tabs.map((t) => ({ ...t, fields: t.fields.map(multi) })) };
+  },
 };

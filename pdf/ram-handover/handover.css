@@ -1062,7 +1062,8 @@ img {
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 4pt;
-  max-width: calc(var(--ho-last-img-w) * 2 + 4pt);
+  /* Several photos (multi-select upload) stay on one row, up to 6, then wrap */
+  max-width: calc(var(--ho-last-img-w) * 6 + 5 * 4pt);
 }
 
 .ho-thumb {

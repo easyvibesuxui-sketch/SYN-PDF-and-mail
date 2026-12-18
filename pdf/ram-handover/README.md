@@ -43,6 +43,7 @@ Last Answers are shown.
 | `bulk` | Several pieces of equipment, Construction Site, the equipment details strip, operating hours per piece |
 | `without-booking` | The equipment card instead of the booking overview |
 | `field-types` | Every field type of the template, each with its Last Answer |
+| `field-types-multi-image` | Same as `field-types`, but the image field holds several photos (multi-select upload): 4 photos, 3 in its Last Answer (page 3). Last Answer thumbnails stay on one row up to 6, then wrap |
 
 ## Field types
 
